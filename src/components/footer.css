@@ -1,0 +1,22 @@
+footer {
+/* position: relative; */
+font-size: 20px;
+text-align: center;
+/* margin-left:575px;
+top:-170px;
+right: 10px;
+padding: 5px 1px; */
+color: #fff;
+}
+
+
+footer span a{
+text-align: center;
+color: #51f0f0;
+text-decoration: none;
+}
+
+
+footer span a:hover{
+color: #808080;
+}
