@@ -19,9 +19,9 @@ const Hero = () => {
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
           <span className="text-[#51f0f0]">Turning Vision Into Reality With Code And Design.</span>
           <br></br>
-          As a skilled <span className="text-[#eee34a]">Full-Stack Developer </span>,<br></br>
+          As a skilled <span className="text-[#eee34a]">Java Full-Stack Developer </span>,<br></br>
           Explore my latest projects,
-          showcasing my expertise in <span className="text-[rgb(83,96,242)]">ReactJs</span> <span className="text-[white]">|</span> <span className="text-[grey]">Web Development</span>
+          showcasing my expertise in <span className="text-[rgb(83,96,242)]">ReactJs</span> <span className="text-[white]">|</span> <span className="text-[grey]">SpringBoot</span>
           </p>
         </div>
         </div>

@@ -46,15 +46,15 @@ const services = [
     icon: web,
   },
   {
-    title: "Full Stack Developer",
+    title: "Java Full Stack Developer",
     icon: mobile,
   },
   {
-    title: "Software Testing",
+    title: "Problem Solving",
     icon: backend,
   },
   {
-    title: "Cloud Computing",
+    title: "Team Collaboration",
     icon: creator,
   },
 ];
@@ -123,9 +123,9 @@ const experiences = [
     iconBg: "#000000",
     date: "Feb 2024 - Present",
     points: [
-      "Working as a developer and is responsible for various tasks including working with TeamSite, managing SIT and UAT teamsite servers, designing user interface . ",
-      "Developed Solid Understanding of Technology such as Java, JDBC, MERN, Apache server, Jenkins, Servlet .",
-      "Working on SBI Card Project & Aurum Credit Card . ",
+      "Achieve a 30% increase in mobile traffic and a 20% decrease in bounce rates after implementing responsive design principles",
+      "Assisted in the development of SBI Card website that garnered over 100,000 users within the first month.",
+      "Collaborated with UX/UI designers to create a user friendly interfaces, improving overall customer satisfaction",
       "Participating in code reviews and providing constructive feedback to other developers.",
     ],
   },
@@ -163,8 +163,8 @@ const testimonials = [
     testimonial:
       "I thought it was impossible to make a website as beautiful as our product, but Anish proved me wrong.",
     name: "Sriti jha",
-    designation: "Manager",
-    company: "Zemoso Technology",
+    designation: "Senior Manager",
+    company: "Tata Consultancy Services",
     image: "https://randomuser.me/api/portraits/women/4.jpg",
   },
   {
@@ -309,7 +309,7 @@ const projects = [
       },
     ],
     image: sharkie,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://virtualassistant-sgbe.onrender.com/",
   },
 
 

@@ -47,13 +47,16 @@ const App = () => {
           </div>   
           <About />
           <Experience />
+          <>
+          {/* <StarsBurner/> */}
+          </>
           <Works />
           <Feedbacks />
 
-          {/* <StarsBurner/> */}
   
 
           <div className="relative z-0">
+          
             <Tech />
             <StarsCanvas/>
             <Contact />
